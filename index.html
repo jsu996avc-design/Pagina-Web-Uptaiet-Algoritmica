@@ -1295,7 +1295,358 @@ int main() {
         </div> 
     </div>
 </div>
-    
+
+<!-- NUEVA SECCIÓN: GUÍA DIDÁCTICA DE LA DOCENTE (ASCENSO) -->
+        <div class="card">
+            <div class="card-header" onclick="toggleCard(this)">
+                Guía Didáctica: Aprendizaje de Algoritmos en C++ (Ing. Aura Becerra)
+                <div class="arrow"></div>
+            </div>
+            <div class="card-content" style="max-height: 15000px;">
+                
+                <!-- ENCABEZADO INSTITUCIONAL DE LA GUÍA -->
+                <div style="background: #2c3e50; color: white; padding: 18px; border-radius: 10px; border-bottom: 4px solid #FFD700; margin-bottom: 20px; text-align: center;">
+                    <p style="font-size: 0.85rem; color: #FFD700; font-weight: bold; margin-bottom: 4px;">PROGRAMA NACIONAL DE FORMACIÓN EN INFORMÁTICA — UPTAIET SEDE SAN JUAN DE COLÓN</p>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 6px;">Guía Didáctica para el Aprendizaje de Algoritmos en C++</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 4px;"><strong>Elaborado por:</strong> Ing. Aura Becerra &nbsp;|&nbsp; <strong>TA:</strong> ASIST. 2026</p>
+                    <p style="font-size: 0.8rem; font-style: italic; opacity: 0.9;">"Formación Holística: Hacia la Emancipación y Trascendencia Universitaria"</p>
+                </div>
+
+                <!-- PRESENTACIÓN -->
+                <details open style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #FFD700; border-radius: 8px; padding: 14px; margin-bottom: 12px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Presentación de la Guía</summary>
+                    <div style="margin-top: 10px; font-size: 0.93rem; color: #333;">
+                        <p style="margin-bottom: 10px;">El aprendizaje de los algoritmos constituye uno de los pilares fundamentales en la formación de los futuros profesionales del área tecnológica en el Trayecto I de la <strong>UPTAIET</strong>. El dominio de la lógica algorítmica exige desarrollar un pensamiento estructurado, analítico y orientado a la resolución eficiente de problemas.</p>
+                        <p style="margin-bottom: 10px;">Las dificultades iniciales no radican únicamente en la sintaxis de C++, sino en una fase previa y determinante: <strong>la comprensión lectora y la correcta interpretación de los enunciados</strong>. Resulta imposible diseñar una solución eficiente si no se logra desglosar exactamente qué solicita el problema, cuáles son los datos de entrada disponibles y qué resultados se esperan obtener.</p>
+                        <p>Esta guía entrena la interpretación de enunciados antes de codificar mediante estrategias de análisis, ejemplos resueltos paso a paso y ejercicios graduales propuestos.</p>
+                    </div>
+                </details>
+
+                <!-- UNIDAD I -->
+                <details style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #2c3e50; border-radius: 8px; padding: 14px; margin-bottom: 12px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Unidad I. Pensar antes de programar: lógica y algoritmos</summary>
+                    <div style="margin-top: 12px; font-size: 0.93rem; color: #333;">
+                        <p style="margin-bottom: 10px;"><strong>Objetivo de la Unidad:</strong> Desarrollar la capacidad de analizar y descomponer enunciados mediante tres preguntas clave (<em>entrada, proceso y salida</em>) antes de escribir código en C++.</p>
+                        <ul style="margin-left: 20px; margin-bottom: 12px;">
+                            <li><strong>Delimitar la entrada:</strong> Distinguir datos variables a solicitar frente a valores fijos.</li>
+                            <li><strong>Definir el proceso:</strong> Determinar fórmulas, condiciones, reglas y pasos intermedios.</li>
+                            <li><strong>Identificar la salida:</strong> Reconocer el resultado final a entregar mediante verbos clave.</li>
+                        </ul>
+
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin: 12px 0 8px 0;">Método rápido para leer un enunciado (De atrás hacia adelante)</h4>
+                        <p style="margin-bottom: 6px;"><strong>a. Salida (¿Qué debo mostrar o entregar al final?):</strong> Busca verbos en infinitivo o imperativo (<em>mostrar, calcular, imprimir</em>). Definir la salida primero aclara qué variables finales necesitas.</p>
+                        <p style="margin-bottom: 6px;"><strong>b. Entrada (¿Qué datos necesito pedir al usuario o recibir?):</strong> Busca los sustantivos indispensables. <em>Regla de oro:</em> Si un número aparece escrito explícitamente (ej. "16% de IVA", "tarifa de $5"), es una <strong>constante del proceso</strong>, no una entrada.</p>
+                        <p style="margin-bottom: 12px;"><strong>c. Proceso (¿Cómo transformo la entrada en la salida?):</strong> Fórmulas matemáticas, condicionales o ciclos que conectan la entrada con la salida.</p>
+
+                        <div style="background: #f4f6f9; border: 1px solid #dce1e7; border-radius: 8px; padding: 12px;">
+                            <p style="font-weight: bold; color: #2c3e50; margin-bottom: 6px;">Ejemplo demostrativo (Venta de cuadernos):</p>
+                            <p style="font-style: italic; margin-bottom: 8px;">"Una tienda vende cuadernos a un precio unitario dado por el usuario. Si el cliente compra 6 o más cuadernos, se aplica un 10% de descuento sobre el total. Muestra el monto final a pagar."</p>
+                            <p><strong>1. Datos de entrada:</strong> <code>cantidad</code> (int), <code>precioUnitario</code> (double).</p>
+                            <p><strong>2. Proceso:</strong> <code>subtotal = cantidad * precioUnitario;</code> Si <code>cantidad >= 6</code> entonces <code>total = subtotal - (subtotal * 0.10);</code> de lo contrario <code>total = subtotal;</code></p>
+                            <p><strong>3. Datos de salida:</strong> <code>total</code> (double).</p>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- UNIDAD II -->
+                <details style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #FFD700; border-radius: 8px; padding: 14px; margin-bottom: 12px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Unidad II. Estrategias para interpretar el enunciado</summary>
+                    <div style="margin-top: 12px; font-size: 0.93rem; color: #333;">
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin-bottom: 8px;">1. Técnica del subrayado por colores (Análisis gramatical)</h4>
+                        <ul style="margin-left: 20px; margin-bottom: 12px;">
+                            <li><span style="background: #fff176; padding: 1px 5px; border-radius: 3px;"><strong>Amarillo (Datos de Entrada):</strong></span> Sustantivos con valores variables que proporciona el usuario (ej. <em>horas trabajadas, faltas, precio</em>).</li>
+                            <li><span style="background: #c5e1a5; padding: 1px 5px; border-radius: 3px;"><strong>Verde oliva (Valores constantes):</strong></span> Datos fijos incluidos en el texto (ej. <em>IVA del 16%, bono de $50</em>).</li>
+                            <li><span style="background: #f48fb1; padding: 1px 5px; border-radius: 3px;"><strong>Fucsia (Restricciones):</strong></span> Condiciones y límites de validación (ej. <em>mayor a 40 horas, entero positivo</em>).</li>
+                            <li><span style="background: #ef9a9a; padding: 1px 5px; border-radius: 3px;"><strong>Rojo (Proceso):</strong></span> Verbos de acción, cálculos y reglas lógicas.</li>
+                            <li><span style="background: #a5d6a7; padding: 1px 5px; border-radius: 3px;"><strong>Verde (Salida):</strong></span> Resultado final a imprimir en pantalla.</li>
+                        </ul>
+
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin-bottom: 8px;">2. Regla de oro para depurar información (Eliminar "ruido")</h4>
+                        <p style="margin-bottom: 12px;">Descarta el contexto narrativo irrelevante (nombres de personas, ciudades o historias de relleno) y no confundas variables auxiliares intermedias (como un <em>subtotal</em>) con datos de entrada.</p>
+
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin-bottom: 8px;">3. Diccionario de Palabras Clave implícitas en C++</h4>
+                        <div style="overflow-x: auto; margin-bottom: 14px;">
+                            <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem;">
+                                <thead>
+                                    <tr style="background: #2c3e50; color: white; text-align: left;">
+                                        <th style="padding: 8px; border: 1px solid #ddd;">Elemento</th>
+                                        <th style="padding: 8px; border: 1px solid #ddd;">Palabras o pistas en el enunciado</th>
+                                        <th style="padding: 8px; border: 1px solid #ddd;">Traducción habitual en C++</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>Entrada</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">"Se lee", "dado", "el usuario ingresa", "registrar", "se solicita".</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><code>cin &gt;&gt; variable;</code></td>
+                                    </tr>
+                                    <tr style="background: #f9f9f9;">
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>Salida</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">"Mostrar", "indicar", "imprimir", "reportar", "determinar".</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><code>cout &lt;&lt; resultado;</code></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>Restricción de dominio</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">"Entero positivo", "nota entre 0 y 20", "distinto de 0".</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Validación con <code>if</code> o <code>while</code> antes de calcular.</td>
+                                    </tr>
+                                    <tr style="background: #f9f9f9;">
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>Restricción de decisión</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">"Si supera...", "en caso contrario", "a partir de...".</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Estructura <code>if / else if / else</code></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>Restricción combinada</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">"Y además", "ambos", "al menos uno", "o bien".</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Operadores lógicos <code>&amp;&amp;</code> (Y) / <code>||</code> (O)</td>
+                                    </tr>
+                                    <tr style="background: #f9f9f9;">
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>Proceso secuencial</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">"Total", "subtotal", "porcentaje", "promedio", "par".</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Operadores aritméticos <code>(+, -, *, /, %)</code></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin-bottom: 8px;">4. Modelo de Ficha de Análisis del Problema</h4>
+                        <div style="overflow-x: auto;">
+                            <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem;">
+                                <thead>
+                                    <tr style="background: #2c3e50; color: white; text-align: left;">
+                                        <th style="padding: 8px; border: 1px solid #ddd;">Bloque</th>
+                                        <th style="padding: 8px; border: 1px solid #ddd;">Pregunta guía</th>
+                                        <th style="padding: 8px; border: 1px solid #ddd;">Qué anotar</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>1. SALIDA</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">¿Qué debo mostrar al final?</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Nombre de variables finales y tipo de dato (<code>int</code>, <code>double</code>, <code>string</code>, <code>bool</code>).</td>
+                                    </tr>
+                                    <tr style="background: #f9f9f9;">
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>2. ENTRADA</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">¿Qué datos pide el programa?</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Solo datos variables necesarios (descarta datos trampa y constantes).</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>3. RESTRICCIONES</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">¿Qué límites o reglas existen?</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Validaciones de dominio (<code>&gt;, &lt;, &gt;=, &lt;=</code>) y condiciones <code>if</code>.</td>
+                                    </tr>
+                                    <tr style="background: #f9f9f9;">
+                                        <td style="padding: 8px; border: 1px solid #ddd;"><strong>4. PROCESO</strong></td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">¿Cómo transformo entrada en salida?</td>
+                                        <td style="padding: 8px; border: 1px solid #ddd;">Fórmulas exactas y pasos lógicos en orden.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- UNIDAD III -->
+                <details style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #2c3e50; border-radius: 8px; padding: 14px; margin-bottom: 12px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Unidad III. Hábitos Prácticos</summary>
+                    <div style="margin-top: 12px; font-size: 0.93rem; color: #333;">
+                        <p style="margin-bottom: 10px;">El mayor error al programar ocurre al empezar a teclear sin un plan claro. Antes de tocar el compilador se deben aplicar tres maniobras disciplinadas:</p>
+                        <ul style="margin-left: 20px;">
+                            <li style="margin-bottom: 8px;"><strong>Evita abrir el editor de código en los primeros 3 minutos:</strong> Llena primero en papel la Ficha de Análisis identificando los 4 bloques (<em>ENTRADA, RESTRICCIONES, PROCESO, SALIDA</em>) antes de escribir <code>#include &lt;iostream&gt;</code>.</li>
+                            <li style="margin-bottom: 8px;"><strong>Prueba de escritorio con casos borde:</strong> Inventa 3 casos de prueba antes de programar: uno con datos normales, uno justo en el límite de la restricción y uno inválido.</li>
+                            <li><strong>Detectar datos "trampa":</strong> Si un dato mencionado en la historia (ej. <em>"En una tienda de Caracas con 5 empleados..."</em>) no se usa en el proceso ni en la salida, descártalo.</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <!-- UNIDAD IV -->
+                <details style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #FFD700; border-radius: 8px; padding: 14px; margin-bottom: 12px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Unidad IV. Ejercicios prácticos de interpretación (Resueltos en C++)</summary>
+                    <div style="margin-top: 12px; font-size: 0.92rem; color: #333;">
+                        
+                        <!-- Ej 1 -->
+                        <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; margin-bottom: 14px; background: #fafafa;">
+                            <p style="font-weight: bold; color: #2c3e50; margin-bottom: 6px;">Ejercicio 1: Conversión de unidades (Secuencial)</p>
+                            <p style="margin-bottom: 8px;">Un corredor registra la distancia recorrida en kilómetros y el tiempo empleado en horas. Calcula y muestra su velocidad promedio en metros por segundo (m/s).</p>
+                            <p style="font-size: 0.88rem; margin-bottom: 8px;"><strong>Análisis:</strong> Entrada: <code>distanciaKm</code>, <code>tiempoHoras</code> (double) | Proceso: <code>metros = distanciaKm * 1000</code>, <code>segundos = tiempoHoras * 3600</code>, <code>velocidadMs = metros / segundos</code> | Salida: <code>velocidadMs</code>.</p>
+                            <pre style="background: #1e1e1e; color: #d4d4d4; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.83rem;">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double distanciaKm = 0.0, tiempoHoras = 0.0;
+    cout &lt;&lt; "Ingrese la distancia recorrida (km): ";
+    cin &gt;&gt; distanciaKm;
+    cout &lt;&lt; "Ingrese el tiempo empleado (horas): ";
+    cin &gt;&gt; tiempoHoras;
+
+    double metros = distanciaKm * 1000.0;
+    double segundos = tiempoHoras * 3600.0;
+    double velocidadMs = metros / segundos;
+
+    cout &lt;&lt; "Velocidad promedio: " &lt;&lt; velocidadMs &lt;&lt; " m/s" &lt;&lt; endl;
+    return 0;
+}</pre>
+                        </div>
+
+                        <!-- Ej 2 -->
+                        <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; margin-bottom: 14px; background: #fafafa;">
+                            <p style="font-weight: bold; color: #2c3e50; margin-bottom: 6px;">Ejercicio 2: Cálculo con acumulación y promedio (Secuencial)</p>
+                            <p style="margin-bottom: 8px;">Un estudiante rinde tres exámenes parciales con distintas ponderaciones (30%, 30% y 40%). Lee las tres calificaciones y muestra la nota definitiva del corte.</p>
+                            <p style="font-size: 0.88rem; margin-bottom: 8px;"><strong>Análisis:</strong> Entrada: <code>nota1, nota2, nota3</code> (double) | Proceso: <code>notaFinal = (nota1 * 0.30) + (nota2 * 0.30) + (nota3 * 0.40)</code> | Salida: <code>notaFinal</code>.</p>
+                            <pre style="background: #1e1e1e; color: #d4d4d4; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.83rem;">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double nota1 = 0.0, nota2 = 0.0, nota3 = 0.0;
+    cout &lt;&lt; "Ingrese la primera calificacion (30%): ";
+    cin &gt;&gt; nota1;
+    cout &lt;&lt; "Ingrese la segunda calificacion (30%): ";
+    cin &gt;&gt; nota2;
+    cout &lt;&lt; "Ingrese la tercera calificacion (40%): ";
+    cin &gt;&gt; nota3;
+
+    double notaFinal = (nota1 * 0.30) + (nota2 * 0.30) + (nota3 * 0.40);
+    cout &lt;&lt; "Nota definitiva del corte: " &lt;&lt; notaFinal &lt;&lt; endl;
+    return 0;
+}</pre>
+                        </div>
+
+                        <!-- Ej 3 -->
+                        <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; margin-bottom: 14px; background: #fafafa;">
+                            <p style="font-weight: bold; color: #2c3e50; margin-bottom: 6px;">Ejercicio 3: Toma de decisión (Condicional)</p>
+                            <p style="margin-bottom: 8px;">En un estacionamiento se cobra una tarifa base de $2.00 por las primeras 2 horas. Cada hora adicional cuesta $1.50. Dado el total de horas estacionado (entero positivo), muestra el monto a cobrar.</p>
+                            <pre style="background: #1e1e1e; color: #d4d4d4; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.83rem;">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int horas = 0;
+    cout &lt;&lt; "Ingrese el total de horas estacionado: ";
+    cin &gt;&gt; horas;
+
+    double cobro = 0.0;
+    if (horas &lt;= 2) {
+        cobro = 2.00;
+    } else {
+        int horasExtra = horas - 2;
+        cobro = 2.00 + (horasExtra * 1.50);
+    }
+
+    cout &lt;&lt; "Monto a cobrar: $" &lt;&lt; cobro &lt;&lt; endl;
+    return 0;
+}</pre>
+                        </div>
+
+                        <!-- Ej 4 -->
+                        <div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; background: #fafafa;">
+                            <p style="font-weight: bold; color: #2c3e50; margin-bottom: 6px;">Ejercicio 4: Validación y cálculo (Condicional / Lógica)</p>
+                            <p style="margin-bottom: 8px;">Un comercio ofrece envío gratis si el monto de la compra es mayor o igual a $50.00; de lo contrario, suma $4.50 de envío. Lee el monto de la compra y muestra si aplica envío gratis junto con el total a pagar.</p>
+                            <pre style="background: #1e1e1e; color: #d4d4d4; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.83rem;">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double montoCompra = 0.0;
+    cout &lt;&lt; "Ingrese el monto de la compra: $";
+    cin &gt;&gt; montoCompra;
+
+    bool envioGratis = false;
+    double totalPagar = 0.0;
+
+    if (montoCompra &gt;= 50.0) {
+        envioGratis = true;
+        totalPagar = montoCompra;
+    } else {
+        envioGratis = false;
+        totalPagar = montoCompra + 4.50;
+    }
+
+    if (envioGratis) {
+        cout &lt;&lt; "Envio gratis: Si" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; "Envio gratis: No (se agregaron $4.50 de envio)" &lt;&lt; endl;
+    }
+    cout &lt;&lt; "Total a pagar: $" &lt;&lt; totalPagar &lt;&lt; endl;
+    return 0;
+}</pre>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- UNIDAD V -->
+                <details style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #2c3e50; border-radius: 8px; padding: 14px; margin-bottom: 12px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Unidad V. Errores comunes al interpretar enunciados en C++</summary>
+                    <div style="margin-top: 12px; font-size: 0.93rem; color: #333;">
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin-bottom: 6px;">1. Comprensión del problema y casos borde</h4>
+                        <ul style="margin-left: 20px; margin-bottom: 10px;">
+                            <li><strong>Asumir el "camino feliz" (Happy Path):</strong> Olvidar números negativos, ceros o divisiones entre cero.</li>
+                            <li><strong>No definir criterios de parada claros:</strong> Provoca bucles infinitos o desbordamientos de memoria.</li>
+                            <li><strong>Mala interpretación de requisitos:</strong> Confundir operadores inclusivos (<code>&lt;=</code>) con exclusivos (<code>&lt;</code>).</li>
+                        </ul>
+
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin-bottom: 6px;">2. Selección de tipos de datos en C++</h4>
+                        <ul style="margin-left: 20px; margin-bottom: 10px;">
+                            <li><strong>Desbordamiento de enteros (Integer Overflow):</strong> Usar <code>int</code> para valores superiores a 2&times;10<sup>9</sup> en lugar de <code>long long</code>.</li>
+                            <li><strong>Pérdida de precisión decimal:</strong> Realizar divisiones enteras por accidente (ej. <code>5 / 2</code> da <code>2</code> en lugar de <code>2.5</code>).</li>
+                            <li><strong>Manejo inadecuado de cadenas:</strong> Confundir <code>cin &gt;&gt;</code> (una palabra) con <code>getline()</code> (línea completa con espacios).</li>
+                        </ul>
+
+                        <h4 style="color: #2c3e50; border-left: 3px solid #D32F2F; padding-left: 8px; margin-bottom: 6px;">3. Diseño de la lógica y rendimiento</h4>
+                        <ul style="margin-left: 20px;">
+                            <li><strong>Ignorar restricciones de tiempo/memoria:</strong> Usar bucles anidados O(n<sup>2</sup>) cuando el tamaño de entrada es muy grande.</li>
+                            <li><strong>Variables sin inicializar:</strong> Asumir que contadores o acumuladores arrancan en <code>0</code> cuando C++ asigna valores basura si no se inicializan.</li>
+                            <li><strong>Confundir constantes con entradas:</strong> Pedir con <code>cin</code> un porcentaje fijo (como el 16% de IVA) que ya dio el enunciado.</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <!-- UNIDAD VI -->
+                <details style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #FFD700; border-radius: 8px; padding: 14px; margin-bottom: 12px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Unidad VI. De la teoría a la Práctica (Casos de Análisis)</summary>
+                    <div style="margin-top: 12px; font-size: 0.92rem; color: #333;">
+                        <p style="margin-bottom: 12px;">Cada ejercicio incluye su desglose metodológico (<em>Datos trampa descartados, Salida, Entrada, Restricciones y Proceso</em>):</p>
+
+                        <div style="background: #f9f9f9; border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; margin-bottom: 10px;">
+                            <p style="font-weight: bold; color: #2c3e50;">Ejercicio 1: Despacho en almacén de repuestos</p>
+                            <p style="margin: 6px 0;">En un almacén de repuestos automotrices que atiende de lunes a sábado con 4 empleados en turno, se venden filtros de aceite a un precio unitario ingresado por el cajero. Si el cliente lleva más de 5 filtros, recibe un 15% de descuento sobre el subtotal; de lo contrario, no tiene descuento. La cantidad de filtros debe ser un número entero mayor que cero. Calcula y muestra el monto del descuento aplicado y el total final a pagar.</p>
+                            <p style="font-size: 0.86rem; color: #555;"><strong>Ficha:</strong> Datos trampa (lunes a sábado, 4 empleados) | Salida: <code>descuento, totalPagar</code> | Entrada: <code>cantidadFiltros (int), precioUnitario (double)</code> | Restricciones: <code>cantidadFiltros &gt; 0</code>; condición <code>cantidadFiltros &gt; 5</code> | Proceso: calcular subtotal, aplicar 15% si supera 5 filtros y restar al subtotal.</p>
+                        </div>
+
+                        <div style="background: #f9f9f9; border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; margin-bottom: 10px;">
+                            <p style="font-weight: bold; color: #2c3e50;">Ejercicio 2: Control de acceso a laboratorio de computación</p>
+                            <p style="margin: 6px 0;">El laboratorio 3 de la facultad cuenta con 25 computadoras instaladas y aire acondicionado central. Para permitir el ingreso de un estudiante a una práctica libre, el sistema lee su promedio académico (escala de 0.0 a 20.0) y la cantidad de materias reprobadas en el semestre anterior. El acceso se aprueba únicamente si el promedio es mayor o igual a 14.5 y tiene 0 materias reprobadas. Indica en pantalla si el acceso es "APROBADO" o "DENEGADO", o muestra un error si los datos están fuera de rango.</p>
+                            <p style="font-size: 0.86rem; color: #555;"><strong>Ficha:</strong> Datos trampa (laboratorio 3, 25 computadoras, aire acondicionado) | Salida: Mensaje ("APROBADO", "DENEGADO" o error) | Entrada: <code>promedio (double), reprobadas (int)</code> | Restricciones: <code>0.0 &lt;= promedio &lt;= 20.0</code> y <code>reprobadas &gt;= 0</code>; condición <code>promedio &gt;= 14.5 &amp;&amp; reprobadas == 0</code>.</p>
+                        </div>
+
+                        <div style="background: #f9f9f9; border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; margin-bottom: 10px;">
+                            <p style="font-weight: bold; color: #2c3e50;">Ejercicio 3: Rendimiento de batería en dron agrícola</p>
+                            <p style="margin: 6px 0;">Un dron agrícola modelo X-400 tiene una envergadura de 1.8 metros y pesa 12 kg. Durante una jornada de fumigación, el operador registra el porcentaje de carga inicial de la batería y el porcentaje de carga final al aterrizar (valores enteros entre 0 y 100, donde la carga inicial debe ser mayor o igual a la final). Sabiendo que cada 1% de batería consumida equivale a 1.5 minutos de vuelo, determina el porcentaje consumido y el tiempo total volado en minutos.</p>
+                            <p style="font-size: 0.86rem; color: #555;"><strong>Ficha:</strong> Datos trampa (modelo X-400, 1.8 m, 12 kg) | Salida: <code>porcentajeConsumido (int), tiempoVuelo (double)</code> | Entrada: <code>cargaInicial (int), cargaFinal (int)</code> | Restricciones: <code>0 &lt;= cargaFinal &lt;= cargaInicial &lt;= 100</code> | Proceso: <code>consumido = cargaInicial - cargaFinal</code>; <code>tiempo = consumido * 1.5</code>.</p>
+                        </div>
+
+                        <div style="background: #f9f9f9; border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px;">
+                            <p style="font-weight: bold; color: #2c3e50;">Ejercicio 4: Cálculo de tarifa de encomienda exprés</p>
+                            <p style="margin: 6px 0;">Una empresa de envíos nacionales fundada hace 15 años cobra una tarifa base de $5.00 por paquete. Se lee el peso del paquete en kilogramos y si el envío es asegurado (1 para sí, 0 para no). Por cada kilogramo que exceda los 3 kg, se cobran $2.00 adicionales. Si el envío es asegurado, se suma un recargo del 8% sobre el costo acumulado hasta ese momento. El peso debe ser mayor a 0 kg y máximo 50 kg. Muestra el costo total del envío.</p>
+                            <p style="font-size: 0.86rem; color: #555;"><strong>Ficha:</strong> Datos trampa (fundada hace 15 años) | Salida: <code>costoTotal (double)</code> | Entrada: <code>peso (double), asegurado (int)</code> | Restricciones: <code>0 &lt; peso &lt;= 50</code> y <code>asegurado == 0 || asegurado == 1</code> | Proceso: base $5.00 + exceso (&gt;3 kg a $2.00/kg) + recargo 8% si <code>asegurado == 1</code>.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- EJERCICIOS PROPUESTOS -->
+                <details style="background: #fff; border: 1px solid #ddd; border-left: 5px solid #D32F2F; border-radius: 8px; padding: 14px;">
+                    <summary style="font-weight: bold; color: #2c3e50; cursor: pointer; font-size: 1rem;">Ejercicios Propuestos (Práctica Independiente)</summary>
+                    <div style="margin-top: 12px; font-size: 0.92rem; color: #333;">
+                        <p style="background: #fff8e1; border-left: 4px solid #FFD700; padding: 10px; margin-bottom: 12px;"><strong>Pista rápida antes de empezar:</strong> Anota en una hoja qué datos pide el enunciado (<code>cin</code>), qué reglas o fórmulas transforman esos datos y qué debe verse en pantalla (<code>cout</code>).</p>
+                        
+                        <p style="margin-bottom: 8px;"><strong>Enunciado 1 (Combustible para un viaje):</strong> Un conductor planea un viaje y conoce la distancia total en kilómetros, el rendimiento de su auto en kilómetros por litro y el precio de un litro de combustible. Determina cuántos litros de combustible necesitará y cuál será el costo total del combustible para el trayecto.</p>
+                        <p style="margin-bottom: 8px;"><strong>Enunciado 2 (Cambio de moneda con comisión):</strong> Una casa de cambio compra dólares y aplica una comisión fija de $2.50 por operación. Dado el monto en dólares que desea cambiar el cliente y la tasa de cambio vigente (pesos o bolívares por dólar), calcula y muestra el monto neto que recibirá el cliente tras descontar la comisión.</p>
+                        <p style="margin-bottom: 8px;"><strong>Enunciado 3 (Calificación de aprobación con asistencia):</strong> Para aprobar una asignatura, un estudiante necesita obtener una nota promedio mayor o igual a 10.0 y tener al menos un 75% de asistencia. Dados el promedio del estudiante y su porcentaje de asistencia, indica si aprueba o reprueba la asignatura.</p>
+                        <p style="margin-bottom: 8px;"><strong>Enunciado 4 (Factura con propina opcional):</strong> En un restaurante se lee el consumo base de una mesa y se pregunta si el cliente desea agregar propina (por ejemplo, S para sí o N para no). Si acepta, se suma un 10% sobre el consumo base; si no, no se agrega propina. Muestra el valor de la propina y el total final a pagar.</p>
+                        <p><strong>Enunciado 5 (Comparación de dos temperaturas):</strong> Se registran dos temperaturas en grados Celsius correspondientes a la mañana y a la tarde de un mismo día. Determina cuál de las dos fue mayor, o si ambas fueron iguales, y muestra la diferencia absoluta entre ellas.</p>
+                    </div>
+                </details>
+
+            </div>
+        </div>            
+            
 <div class="video-grid">
     <div class="video-grid">
     
